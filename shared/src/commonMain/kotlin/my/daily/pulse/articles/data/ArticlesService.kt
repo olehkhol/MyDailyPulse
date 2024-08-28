@@ -7,7 +7,7 @@ import io.ktor.client.request.get
 class ArticlesService(private val httpClient: HttpClient) {
 
     private val country = "us"
-    private val category = ""
+    private val category = "business"
     private val apiKey = "YOUR_API_KEY"
 
     suspend fun fetchArticles(): List<ArticleRaw> {
